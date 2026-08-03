@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+a.active hr{
+    display: block;
+}
+/* isse underline nhi dikhega jispe click krenge uspe aega */
